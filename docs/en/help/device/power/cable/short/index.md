@@ -1,3 +1,3 @@
 # Short cable
 
-Text follows.
+Use a short cable.

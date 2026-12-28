@@ -1,3 +1,3 @@
 # Gray
 
-Text follows.
+Scan in gray.

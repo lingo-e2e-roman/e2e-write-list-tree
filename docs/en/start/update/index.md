@@ -1,3 +1,3 @@
 # Update
 
-Text follows.
+Press the button.
