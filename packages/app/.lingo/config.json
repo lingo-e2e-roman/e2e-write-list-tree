@@ -1,13 +1,4 @@
 {
   "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
-  "sourceLocale": "en",
+  "sourceLocale": "en"
   "targetLocales": [
-    "de"
-  ],
-  "files": [
-    {
-      "pattern": "locales/strings.json",
-      "targetPath": "by-app-config/[locale]/[path]"
-    }
-  ]
-}
