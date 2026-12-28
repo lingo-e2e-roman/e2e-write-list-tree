@@ -1,0 +1,38 @@
+{
+  "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
+  "sourceLocale": "en",
+  "targetLocales": [
+    "de"
+  ],
+  "files": [
+    {
+      "pattern": "docs/en/**/*.md"
+    },
+    {
+      "pattern": "messages.en.json"
+    },
+    {
+      "pattern": "packages/**/locales/strings.json",
+      "targetPath": "by-root-config/[locale]/[path]"
+    }
+  ],
+  "github": {
+    "workflows": {
+      "onPushToDefaultBranch": {
+        "enabled": false,
+        "commit": {
+          "message": "NO-TICKET Update translations after merge"
+        },
+        "pullRequest": {
+          "title": "NO-TICKET Add new translations"
+        }
+      },
+      "onPullRequest": {
+        "enabled": false,
+        "commit": {
+          "message": "NO-TICKET Translate this pull request"
+        }
+      }
+    }
+  }
+}
