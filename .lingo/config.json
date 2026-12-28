@@ -28,7 +28,7 @@
         }
       },
       "onPullRequest": {
-        "enabled": true,
+        "enabled": false,
         "commit": {
           "message": "NO-TICKET Translate this pull request"
         }
