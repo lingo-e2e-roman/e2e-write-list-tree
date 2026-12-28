@@ -1,21 +1,4 @@
 {
-  "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
-  "sourceLocale": "en",
-  "targetLocales": [
-    "de"
-  ],
-  "files": [
-    {
-      "pattern": "docs/en/**/*.md"
-    },
-    {
-      "pattern": "messages.en.json"
-    },
-    {
-      "pattern": "packages/**/locales/strings.json",
-      "targetPath": "by-root-config/[locale]/[path]"
-    }
-  ],
   "github": {
     "workflows": {
       "onPushToDefaultBranch": {
