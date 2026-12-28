@@ -1,0 +1,3 @@
+# Installieren
+
+Öffne die Schachtel.
