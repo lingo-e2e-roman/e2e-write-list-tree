@@ -8,10 +8,6 @@
     {
       "pattern": "**/locales/strings.json",
       "targetPath": "by-web-config/[locale]/[path]"
-    },
-    {
-      "pattern": "locales/strings.json",
-      "targetPath": "by-web-config/[locale]/[path]"
     }
   ]
 }
