@@ -1,3 +1,3 @@
-# Neuigkeit eins
+# Nachricht eins
 
 Der Laden ist geöffnet.
