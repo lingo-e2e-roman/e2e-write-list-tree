@@ -1,0 +1,3 @@
+# Grau
+
+In Graustufen scannen.

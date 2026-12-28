@@ -1,3 +1,3 @@
 # Install
 
-Text follows.
+Open the box.

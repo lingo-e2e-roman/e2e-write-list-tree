@@ -1,3 +1,3 @@
 # Color
 
-Text follows.
+Scan in color.

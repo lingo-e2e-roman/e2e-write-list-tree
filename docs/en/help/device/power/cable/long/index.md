@@ -1,3 +1,3 @@
 # Long cable
 
-Text follows.
+Use a long cable.
