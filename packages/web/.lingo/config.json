@@ -6,7 +6,10 @@
   ],
   "files": [
     {
-      "pattern": "**/locales/strings.json",
+      "include": [
+        "locales/strings.json",
+        "*/locales/strings.json"
+      ],
       "targetPath": "by-web-config/[locale]/[path]"
     }
   ]
