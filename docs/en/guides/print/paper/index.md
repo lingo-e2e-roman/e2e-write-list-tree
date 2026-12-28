@@ -1,3 +1,3 @@
 # Paper
 
-Text follows.
+Add white paper.
