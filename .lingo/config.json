@@ -19,7 +19,7 @@
   "github": {
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": false,
+        "enabled": true,
         "commit": {
           "message": "NO-TICKET Update translations after merge"
         },
